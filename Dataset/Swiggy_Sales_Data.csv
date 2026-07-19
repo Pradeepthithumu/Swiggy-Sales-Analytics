@@ -1,0 +1,11 @@
+Order_ID,Customer,Restaurant,City,Food_Category,Order_Value
+1,Rahul,Biryani House,Hyderabad,Biryani,450
+2,Sita,Pizza Hub,Bangalore,Pizza,600
+3,Ravi,Burger Point,Chennai,Burger,300
+4,Priya,Pizza Hub,Bangalore,Pizza,700
+5,Meena,Biryani House,Hyderabad,Biryani,550
+6,Anu,Burger Point,Chennai,Burger,250
+7,Ramesh,Pizza Hub,Bangalore,Pizza,650
+8,Arun,Biryani House,Hyderabad,Biryani,500
+9,Kiran,Burger Point,Chennai,Burger,350
+10,Pooja,Pizza Hub,Bangalore,Pizza,750
